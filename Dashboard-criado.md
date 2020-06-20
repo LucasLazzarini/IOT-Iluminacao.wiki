@@ -1,0 +1,1 @@
+![Dash](https://github.com/LucasLazzarini/IOT-Iluminacao/blob/master/ImagensApp/Dash.jpg?raw=true)
