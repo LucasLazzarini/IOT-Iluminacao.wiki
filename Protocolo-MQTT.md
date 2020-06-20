@@ -7,5 +7,3 @@ O projeto utilizou um broker público chamado Eclipse, que utiliza a comunicaç�
 
 Foi utilizado o aplicativo [MQTT Dashboard](https://play.google.com/store/apps/details?id=com.app.vetru.mqttdashboard&hl=pt_BR) que é um aplicativo gratuito para android que consegue se comunicar com o NodeMCU com as mensagens em Tópicos.
 
-### DashBoard criado
-![Dash](https://github.com/LucasLazzarini/IOT-Iluminacao/blob/master/ImagensApp/Dash.jpg?raw=true)
