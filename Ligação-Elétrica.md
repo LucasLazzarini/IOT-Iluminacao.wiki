@@ -1,1 +1,1 @@
-ADICIONAR IMAGEM
+![Instalação elétrica](https://github.com/LucasLazzarini/IOT-Iluminacao/blob/master/InstacaoEletrica.jpg?raw=true)ADICIONAR 
