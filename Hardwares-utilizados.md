@@ -7,6 +7,7 @@ O módulo Wifi ESP8266 NodeMCU é uma placa de desenvolvimento que possui o chip
 
 ### Micro Servo
 Ele é motor que modifica de acordo com o grau de rotação recebido, controlando o giro e a posição precisamente.
+
 ![Micro Servo](https://uploads.filipeflop.com/2017/07/7MS09-6.jpg)
 
 ### Resistor 10k
