@@ -1,16 +1,16 @@
 # Descrição dos Hardwares utilizados
 
 ### NodeMCU 
-O módulo Wifi ESP8266 NodeMCU é uma placa de desenvolvimento que combina o chip ESP8266, uma interface usb-serial e um regulador de tensão 3.3V. A programação pode ser feita usando LUA ou a IDE do Arduino, utilizando a comunicação via cabo micro-usb. Agora ficou mais fácil comprar o seu Módulo NodeMcu ESP-12F por um ótimo preço e envio para todo o Brasil.
+O módulo Wifi ESP8266 NodeMCU é uma placa de desenvolvimento que possui o chip ESP8266. Ele pode ser programado em LUA ou a IDE do Arduino.
 
 ![NodeMCU](https://uploads.filipeflop.com/2017/07/6WL19_1-min.jpg)
 
 ### Micro Servo
-Ele é um módulo que apresenta movimentos proporcionais aos comandos indicados, controlando o giro e a posição, diferente da maioria dos motores. Servomotores são dispositivos de malha fechada, seu funcionamento dá-se por meio do recebimento de um sinal de controle, onde passam a verificar a posição atual, e atuam no sistema indo para a posição desejada.
+Ele é motor que modifica de acordo com o grau de rotação recebido, controlando o giro e a posição precisamente.
 ![Micro Servo](https://uploads.filipeflop.com/2017/07/7MS09-6.jpg)
 
 ### Resistor 10k
-O Resistor 10K é um dispositivo muito utilizado em equipamentos elétricos e circuitos eletrônicos. Com ele você pode gerar calor, limitar a corrente elétrica e produzir queda de tensão. Resistores são componentes que têm por finalidade oferecer uma oposição à passagem de corrente elétrica, através de seu material.
+Resistores têm a finalidade de oferecer uma oposição à passagem de corrente elétrica.
 ![Resistor 10k](https://www.baudaeletronica.com.br/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/f/cfr-25jb-10k.jpg)
 
 ### Protoboard
